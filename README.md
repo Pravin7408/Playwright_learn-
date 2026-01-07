@@ -1,4 +1,3 @@
-Great — below is a focused, actionable 45-day deep learning plan to go from zero to advanced with Playwright + TypeScript. It includes a day-by-day schedule, exercises, milestones, acceptance criteria, repo scaffold files you can drop into your repository, CI workflow, and quick cheat sheets. Work at your own pace — the plan assumes ~1–2 hours/day (adjust up to 3–4 if you can).
 
 Summary
 - Goal: Become confident writing reliable Playwright Test suites in TypeScript, design maintainable test architecture (POM), use network mocks, debugging tools, CI, and advanced topics (accessibility, visual checks, performance).
